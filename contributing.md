@@ -130,6 +130,6 @@ We welcome contributors of all experience levels. Be kind, patient, and supporti
 
 ## Thank You 
 
-Every contribution—big or small—helps make **how-to-golang** a better learning resource for the Go community.
+Every contribution big or small helps make **how-to-golang** a better learning resource for the Go community.
 
 Happy coding! 
